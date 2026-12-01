@@ -94,8 +94,6 @@ eco-sentinel-x-V1.0/
 └── README.md
 ```
 
-> **Path Convention Note:** Screenshots below reference `media/dashboard/...` and `media/enclosure/...` corresponding to the structured `media/` directory layout above.
-
 ---
 
 ## Hardware Bill of Materials (BOM — V1.0)
